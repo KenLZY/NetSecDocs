@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="469.08pt" height="211.104pt" viewBox="0 0 469.08 211.104" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T18:05:15.206158</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 211.104 
+L 469.08 211.104 
+L 469.08 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 90.735429 44.70322 
+L 136.491429 44.70322 
+L 136.491429 25.23161 
+L 90.735429 25.23161 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #eceef1; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 136.491429 44.70322 
+L 185.515714 44.70322 
+L 185.515714 25.23161 
+L 136.491429 25.23161 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #eceef1; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 185.515714 44.70322 
+L 270.491143 44.70322 
+L 270.491143 25.23161 
+L 185.515714 25.23161 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #eceef1; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 90.735429 85.269073 
+L 136.491429 85.269073 
+L 136.491429 65.797463 
+L 90.735429 65.797463 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #eceef1; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 136.491429 85.269073 
+L 178.979143 85.269073 
+L 178.979143 65.797463 
+L 136.491429 65.797463 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #fbe3d3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 178.979143 85.269073 
+L 228.003429 85.269073 
+L 228.003429 65.797463 
+L 178.979143 65.797463 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #d6f0e3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 228.003429 85.269073 
+L 312.978857 85.269073 
+L 312.978857 65.797463 
+L 228.003429 65.797463 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #d6f0e3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 312.978857 85.269073 
+L 352.198286 85.269073 
+L 352.198286 65.797463 
+L 312.978857 65.797463 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #d6f0e3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 352.198286 85.269073 
+L 394.686 85.269073 
+L 394.686 65.797463 
+L 352.198286 65.797463 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #fbe3d3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 90.735429 125.834927 
+L 136.491429 125.834927 
+L 136.491429 106.363317 
+L 90.735429 106.363317 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #eceef1; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 136.491429 125.834927 
+L 178.979143 125.834927 
+L 178.979143 106.363317 
+L 136.491429 106.363317 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #e6defc; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 178.979143 125.834927 
+L 228.003429 125.834927 
+L 228.003429 106.363317 
+L 178.979143 106.363317 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #eceef1; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 228.003429 125.834927 
+L 312.978857 125.834927 
+L 312.978857 106.363317 
+L 228.003429 106.363317 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #eceef1; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 90.735429 166.40078 
+L 136.491429 166.40078 
+L 136.491429 146.929171 
+L 90.735429 146.929171 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #dbe6fb; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 136.491429 166.40078 
+L 178.979143 166.40078 
+L 178.979143 146.929171 
+L 136.491429 146.929171 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #fbe3d3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 178.979143 166.40078 
+L 224.735143 166.40078 
+L 224.735143 146.929171 
+L 178.979143 146.929171 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #d6f0e3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 224.735143 166.40078 
+L 273.759429 166.40078 
+L 273.759429 146.929171 
+L 224.735143 146.929171 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #d6f0e3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 273.759429 166.40078 
+L 358.734857 166.40078 
+L 358.734857 146.929171 
+L 273.759429 146.929171 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #d6f0e3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 358.734857 166.40078 
+L 397.954286 166.40078 
+L 397.954286 146.929171 
+L 358.734857 146.929171 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #d6f0e3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 397.954286 166.40078 
+L 440.442 166.40078 
+L 440.442 146.929171 
+L 397.954286 146.929171 
+z
+" clip-path="url(#p9ae582da73)" style="fill: #fbe3d3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 178.979143 89.163395 
+L 352.198286 89.163395 
+" clip-path="url(#p9ae582da73)" style="fill: none; stroke: #2e9e6a; stroke-width: 3"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 136.491429 61.903141 
+L 352.198286 61.903141 
+" clip-path="url(#p9ae582da73)" style="fill: none; stroke: #7253ed; stroke-width: 2"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 90.735429 102.468995 
+L 312.978857 102.468995 
+" clip-path="url(#p9ae582da73)" style="fill: none; stroke: #7253ed; stroke-width: 2"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 178.979143 170.295102 
+L 397.954286 170.295102 
+" clip-path="url(#p9ae582da73)" style="fill: none; stroke: #2e9e6a; stroke-width: 3"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 136.491429 143.034849 
+L 397.954286 143.034849 
+" clip-path="url(#p9ae582da73)" style="fill: none; stroke: #7253ed; stroke-width: 2"/>
+   </g>
+   <g id="line2d_6"/>
+   <g id="line2d_7"/>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end" x="85.833" y="37.305657" transform="rotate(-0 85.833 37.305657)">Original</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="113.613429" y="37.045852" transform="rotate(-0 113.613429 37.045852)">IP hdr</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="161.003571" y="37.045852" transform="rotate(-0 161.003571 37.045852)">TCP hdr</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="228.003429" y="37.045852" transform="rotate(-0 228.003429 37.045852)">Payload</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end" x="85.833" y="77.871159" transform="rotate(-0 85.833 77.871159)">Transport + ESP</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="113.613429" y="77.611706" transform="rotate(-0 113.613429 77.611706)">IP hdr</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="157.735286" y="77.611706" transform="rotate(-0 157.735286 77.611706)">ESP hdr</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="203.491286" y="77.611706" transform="rotate(-0 203.491286 77.611706)">TCP hdr</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="270.491143" y="77.611706" transform="rotate(-0 270.491143 77.611706)">Payload</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="332.588571" y="77.611706" transform="rotate(-0 332.588571 77.611706)">ESP trl</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="373.442143" y="77.611706" transform="rotate(-0 373.442143 77.611706)">ESP auth</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end" x="85.833" y="118.437013" transform="rotate(-0 85.833 118.437013)">Transport + AH</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="113.613429" y="118.177559" transform="rotate(-0 113.613429 118.177559)">IP hdr</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="157.735286" y="118.177559" transform="rotate(-0 157.735286 118.177559)">AH hdr</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="203.491286" y="118.177559" transform="rotate(-0 203.491286 118.177559)">TCP hdr</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="270.491143" y="118.177559" transform="rotate(-0 270.491143 118.177559)">Payload</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: end" x="85.833" y="159.003218" transform="rotate(-0 85.833 159.003218)">Tunnel + ESP</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="113.613429" y="158.743101" transform="rotate(-0 113.613429 158.743101)">New IP</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="157.735286" y="158.743413" transform="rotate(-0 157.735286 158.743413)">ESP hdr</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="201.857143" y="158.743413" transform="rotate(-0 201.857143 158.743413)">IP hdr</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="249.247286" y="158.743413" transform="rotate(-0 249.247286 158.743413)">TCP hdr</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="316.247143" y="158.743413" transform="rotate(-0 316.247143 158.743413)">Payload</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="378.344571" y="158.743413" transform="rotate(-0 378.344571 158.743413)">ESP trl</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="419.198143" y="158.743413" transform="rotate(-0 419.198143 158.743413)">ESP auth</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_8">
+     <path d="M 243.172656 196.668688 
+L 251.672656 196.668688 
+L 260.172656 196.668688 
+" style="fill: none; stroke: #2e9e6a; stroke-width: 3; stroke-linecap: square"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="266.972656" y="199.643688" transform="rotate(-0 266.972656 199.643688)">encrypted</text>
+    </g>
+    <g id="line2d_9">
+     <path d="M 327.143359 196.668688 
+L 335.643359 196.668688 
+L 344.143359 196.668688 
+" style="fill: none; stroke: #7253ed; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="350.943359" y="199.643688" transform="rotate(-0 350.943359 199.643688)">authenticated (integrity)</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9ae582da73">
+   <rect x="5.76" y="5.76" width="457.56" height="199.584"/>
+  </clipPath>
+ </defs>
+</svg>

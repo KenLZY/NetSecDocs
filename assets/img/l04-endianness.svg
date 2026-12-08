@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="376.430466pt" height="139.252392pt" viewBox="0 0 376.430466 139.252392" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T18:05:14.772647</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 139.252392 
+L 376.430466 139.252392 
+L 376.430466 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 96.513485 64.0512 
+L 155.261409 64.0512 
+L 155.261409 27.6192 
+L 96.513485 27.6192 
+z
+" clip-path="url(#p3dba54934a)" style="fill: #dbe6fb; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 155.261409 64.0512 
+L 214.009334 64.0512 
+L 214.009334 27.6192 
+L 155.261409 27.6192 
+z
+" clip-path="url(#p3dba54934a)" style="fill: #dbe6fb; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 214.009334 64.0512 
+L 272.757258 64.0512 
+L 272.757258 27.6192 
+L 214.009334 27.6192 
+z
+" clip-path="url(#p3dba54934a)" style="fill: #dbe6fb; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 272.757258 64.0512 
+L 331.505183 64.0512 
+L 331.505183 27.6192 
+L 272.757258 27.6192 
+z
+" clip-path="url(#p3dba54934a)" style="fill: #dbe6fb; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 96.513485 116.8776 
+L 155.261409 116.8776 
+L 155.261409 80.4456 
+L 96.513485 80.4456 
+z
+" clip-path="url(#p3dba54934a)" style="fill: #fbe3d3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 155.261409 116.8776 
+L 214.009334 116.8776 
+L 214.009334 80.4456 
+L 155.261409 80.4456 
+z
+" clip-path="url(#p3dba54934a)" style="fill: #fbe3d3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 214.009334 116.8776 
+L 272.757258 116.8776 
+L 272.757258 80.4456 
+L 214.009334 80.4456 
+z
+" clip-path="url(#p3dba54934a)" style="fill: #fbe3d3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 272.757258 116.8776 
+L 331.505183 116.8776 
+L 331.505183 80.4456 
+L 272.757258 80.4456 
+z
+" clip-path="url(#p3dba54934a)" style="fill: #fbe3d3; stroke: #333333; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="125.887447" y="14.868" transform="rotate(-0 125.887447 14.868)">0x1000</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="184.635371" y="14.868" transform="rotate(-0 184.635371 14.868)">0x1001</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="243.383296" y="14.868" transform="rotate(-0 243.383296 14.868)">0x1002</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="302.131221" y="14.868" transform="rotate(-0 302.131221 14.868)">0x1003</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(42.062344 42.772212)">Big endian</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(19.553906 53.574673)">(network order)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="125.887447" y="48.692622" transform="rotate(-0 125.887447 48.692622)">AA</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="184.635371" y="48.692622" transform="rotate(-0 184.635371 48.692622)">BB</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="243.383296" y="48.692622" transform="rotate(-0 243.383296 48.692622)">CC</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="302.131221" y="48.692622" transform="rotate(-0 302.131221 48.692622)">DD</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(33.841406 95.598612)">Little endian</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(5.76 106.401073)">(x86, ARM default)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="125.887447" y="101.519022" transform="rotate(-0 125.887447 101.519022)">DD</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="184.635371" y="101.519022" transform="rotate(-0 184.635371 101.519022)">CC</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="243.383296" y="101.519022" transform="rotate(-0 243.383296 101.519022)">BB</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle" x="302.131221" y="101.519022" transform="rotate(-0 302.131221 101.519022)">AA</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="214.009334" y="131.4504" transform="rotate(-0 214.009334 131.4504)">storing 0xAABBCCDD  (MSB = AA)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3dba54934a">
+   <rect x="24.710466" y="5.76" width="345.96" height="127.512"/>
+  </clipPath>
+ </defs>
+</svg>

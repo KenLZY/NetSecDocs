@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="215.299459pt" height="200.016pt" viewBox="0 0 215.299459 200.016" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T18:05:15.235066</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 200.016 
+L 215.299459 200.016 
+L 215.299459 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 107.64973 128.027676 
+C 121.160466 128.027676 134.119656 122.659803 143.673189 113.10627 
+C 153.226722 103.552737 158.594595 90.593547 158.594595 77.082811 
+C 158.594595 63.572075 153.226722 50.612885 143.673189 41.059351 
+C 134.119656 31.505818 121.160466 26.137946 107.64973 26.137946 
+C 94.138994 26.137946 81.179803 31.505818 71.62627 41.059351 
+C 62.072737 50.612885 56.704865 63.572075 56.704865 77.082811 
+C 56.704865 90.593547 62.072737 103.552737 71.62627 113.10627 
+C 81.179803 122.659803 94.138994 128.027676 107.64973 128.027676 
+z
+" clip-path="url(#p3294c4edf5)" style="fill: #3b6fd8; opacity: 0.18; stroke: #3b6fd8; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 79.630054 173.878054 
+C 93.14079 173.878054 106.09998 168.510182 115.653513 158.956649 
+C 125.207047 149.403115 130.574919 136.443925 130.574919 122.933189 
+C 130.574919 109.422453 125.207047 96.463263 115.653513 86.90973 
+C 106.09998 77.356197 93.14079 71.988324 79.630054 71.988324 
+C 66.119318 71.988324 53.160128 77.356197 43.606595 86.90973 
+C 34.053062 96.463263 28.685189 109.422453 28.685189 122.933189 
+C 28.685189 136.443925 34.053062 149.403115 43.606595 158.956649 
+C 53.160128 168.510182 66.119318 173.878054 79.630054 173.878054 
+z
+" clip-path="url(#p3294c4edf5)" style="fill: #e07b39; opacity: 0.18; stroke: #e07b39; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 135.669405 173.878054 
+C 149.180141 173.878054 162.139332 168.510182 171.692865 158.956649 
+C 181.246398 149.403115 186.61427 136.443925 186.61427 122.933189 
+C 186.61427 109.422453 181.246398 96.463263 171.692865 86.90973 
+C 162.139332 77.356197 149.180141 71.988324 135.669405 71.988324 
+C 122.158669 71.988324 109.199479 77.356197 99.645946 86.90973 
+C 90.092413 96.463263 84.724541 109.422453 84.724541 122.933189 
+C 84.724541 136.443925 90.092413 149.403115 99.645946 158.956649 
+C 109.199479 168.510182 122.158669 173.878054 135.669405 173.878054 
+z
+" clip-path="url(#p3294c4edf5)" style="fill: #2e9e6a; opacity: 0.18; stroke: #2e9e6a; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="107.64973" y="39.128886" transform="rotate(-0 107.64973 39.128886)">online at T1</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="54.412346" y="146.622551" transform="rotate(-0 54.412346 146.622551)">online at T2</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #333333" x="160.887114" y="146.622551" transform="rotate(-0 160.887114 146.622551)">online at T3</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="107.64973" y="110.507581" transform="rotate(-0 107.64973 110.507581)">Bob</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3294c4edf5">
+   <rect x="5.76" y="5.76" width="203.779459" height="188.496"/>
+  </clipPath>
+ </defs>
+</svg>
