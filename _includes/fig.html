@@ -1,0 +1,2 @@
+<img src="{{ include.src | prepend: '/assets/img/' | relative_url }}" alt="{{ include.alt | default: include.caption }}" loading="lazy">
+{% if include.caption %}<p class="figcap">{{ include.caption }}</p>{% endif %}

@@ -1,0 +1,249 @@
+// Sidebar title: keep it small enough to fit the header
+.site-title {
+  font-size: 1.05rem !important;
+  font-weight: 600;
+  line-height: 1.3;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+// Page subtitles a little smaller
+.main-content .fs-5.fw-300 { color: $grey-dk-100; }
+
+// Body text and tables
+.main-content { line-height: 1.65; }
+.main-content table { font-size: 0.9rem !important; }
+.main-content td, .main-content th { vertical-align: top; }
+
+// Wide display formulas scroll instead of overflowing the page
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 0.25rem 0;
+}
+
+// Figures
+.main-content img {
+  display: block;
+  margin: 1.25rem auto 0.25rem;
+  max-width: 100%;
+  height: auto;
+}
+.main-content .figcap {
+  text-align: center;
+  font-size: 0.85rem;
+  color: $grey-dk-000;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+// Mermaid diagrams: centred, no code-block background, scroll if wide
+.main-content pre.mermaid, .main-content .language-mermaid {
+  background: none !important;
+  border: none !important;
+  text-align: center;
+  overflow-x: auto;
+}
+.main-content pre.mermaid svg { max-width: 100%; height: auto; }
+
+// Make the light-grey "Worked example" callout title readable (light mode)
+html:not([data-theme="dark"]) .main-content .example::before,
+html:not([data-theme="dark"]) .main-content .example-title { color: $grey-dk-100 !important; }
+
+// ---------- Light / dark toggle ----------
+.theme-toggle {
+  margin: auto 1rem auto 0.5rem;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.85rem;
+  font-family: inherit;
+  line-height: 1.4;
+  white-space: nowrap;
+  cursor: pointer;
+  border-radius: 999px;
+  border: 1px solid $border-color;
+  background: transparent;
+  color: inherit;
+}
+.theme-toggle:hover { border-color: $link-color; color: $link-color; }
+.main-header { display: flex; align-items: center; }
+.main-header .search { flex: 1 1 auto; }
+
+// Figures and Mermaid diagrams are drawn with dark ink: give them a light card in dark mode
+html[data-theme="dark"] .main-content img,
+html[data-theme="dark"] .main-content pre.mermaid,
+html[data-theme="dark"] .main-content .language-mermaid {
+  background: #f5f6fa !important;
+  border-radius: 6px;
+  padding: 0.75rem;
+}
+html[data-theme="dark"] .main-content .figcap { color: #b5b0c2; }
+
+// ---------- Dark-mode readability fixes ----------
+html[data-theme="dark"] .main-content .fs-5.fw-300 { color: #b9b4c8; }
+
+// Rendered Mermaid diagrams (any element Mermaid draws) get the light card too
+html[data-theme="dark"] .main-content svg[aria-roledescription],
+html[data-theme="dark"] .main-content code.language-mermaid {
+  background: #f5f6fa !important;
+  border-radius: 6px;
+  padding: 0.75rem;
+  display: block;
+  margin: 0 auto;
+}
+
+// ---------- Flashcards ----------
+.fc-widget {
+  --fc-bg: #ffffff;
+  --fc-back: #f3f0fd;
+  --fc-border: #dcd6f5;
+  --fc-text: #27262b;
+  --fc-muted: #6b6775;
+  --fc-accent: #7253ed;
+  --fc-good: #1d9a63;
+  --fc-warn: #c0661c;
+  margin: 1rem 0 2rem;
+  padding: 1rem;
+  border: 1px solid var(--fc-border);
+  border-radius: 10px;
+  background: rgba(114, 83, 237, 0.04);
+  outline: none;
+}
+html[data-theme="dark"] .fc-widget {
+  --fc-bg: #302d36;
+  --fc-back: #3a3550;
+  --fc-border: #4a4560;
+  --fc-text: #f0eef5;
+  --fc-muted: #b5b0c2;
+  --fc-accent: #a58df7;
+  --fc-good: #41d693;
+  --fc-warn: #f0a45a;
+  background: rgba(165, 141, 247, 0.06);
+}
+.fc-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem; font-size: 0.85rem; color: var(--fc-muted); }
+.fc-counter { white-space: nowrap; }
+.fc-bar { flex: 1; height: 6px; border-radius: 3px; background: var(--fc-border); overflow: hidden; }
+.fc-fill { height: 100%; width: 0; background: var(--fc-good); transition: width 0.3s ease; }
+
+.fc-card {
+  display: block; width: 100%; min-height: 13rem; padding: 0; border: 0; background: none;
+  perspective: 1200px; cursor: pointer; font: inherit; text-align: left; color: inherit;
+}
+.fc-card:focus-visible { outline: 3px solid var(--fc-accent); outline-offset: 3px; border-radius: 12px; }
+.fc-inner {
+  position: relative; display: grid; min-height: 13rem;
+  transition: transform 0.45s ease; transform-style: preserve-3d;
+}
+.fc-card.is-flipped .fc-inner { transform: rotateY(180deg); }
+.fc-face {
+  grid-area: 1 / 1; display: flex; flex-direction: column; justify-content: center;
+  padding: 1.5rem 1.75rem; border: 1px solid var(--fc-border); border-radius: 12px;
+  background: var(--fc-bg); color: var(--fc-text);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 6px 18px rgba(0,0,0,0.06);
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+}
+.fc-back { transform: rotateY(180deg); background: var(--fc-back); }
+.fc-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fc-accent); margin-bottom: 0.5rem; }
+.fc-tag { font-size: 0.75rem; color: var(--fc-muted); margin-bottom: 0.25rem; }
+.fc-tag:empty { display: none; }
+.fc-text { font-size: 1.1rem; line-height: 1.5; white-space: pre-line; }
+.fc-back .fc-text { font-size: 1rem; }
+.fc-hint { margin-top: 1rem; font-size: 0.75rem; color: var(--fc-muted); }
+
+.fc-controls { display: flex; gap: 0.5rem; justify-content: center; margin-top: 0.9rem; flex-wrap: wrap; }
+.fc-tools { display: flex; gap: 0.5rem; align-items: center; justify-content: center; margin-top: 0.5rem; flex-wrap: wrap; }
+.fc-keys { font-size: 0.75rem; color: var(--fc-muted); margin-left: 0.5rem; }
+.fc-btn {
+  font: inherit; font-size: 0.9rem; padding: 0.4rem 1rem; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--fc-border); background: var(--fc-bg); color: var(--fc-text); min-width: 3rem;
+}
+.fc-btn:hover { border-color: var(--fc-accent); color: var(--fc-accent); }
+.fc-btn.fc-got { border-color: var(--fc-good); color: var(--fc-good); font-weight: 600; }
+.fc-btn.fc-got:hover { background: var(--fc-good); color: #fff; }
+.fc-btn.fc-again { border-color: var(--fc-warn); color: var(--fc-warn); font-weight: 600; }
+.fc-btn.fc-again:hover { background: var(--fc-warn); color: #fff; }
+.fc-btn.fc-ghost { font-size: 0.8rem; padding: 0.25rem 0.75rem; background: transparent; }
+.fc-btn.fc-primary { background: var(--fc-accent); border-color: var(--fc-accent); color: #fff; }
+.fc-done { text-align: center; padding: 2rem 1rem; border: 1px dashed var(--fc-good); border-radius: 12px; color: var(--fc-text); }
+.fc-done-msg { margin: 0 0 1rem; font-size: 1.05rem; }
+.fc-done[hidden], .fc-card[hidden], .fc-controls[hidden] { display: none !important; }
+
+@media (prefers-reduced-motion: reduce) { .fc-inner { transition: none; } }
+
+// ---------- "On this page" pane ----------
+.otp { display: none; }
+
+@media (min-width: 80rem) {
+  // give the page room for a third column
+  .main { max-width: none; }
+  .has-otp .main-content-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 14rem;
+    column-gap: 2.5rem;
+    align-items: start;
+  }
+  .has-otp .main-content-wrap > .breadcrumb-nav,
+  .has-otp .main-content-wrap > .main-content { grid-column: 1; }
+  .has-otp .main-content-wrap > .main-content { max-width: 56rem; }
+  .has-otp .otp {
+    display: flex;
+    flex-direction: column;
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    position: sticky;
+    top: 1.5rem;
+    max-height: calc(100vh - 3rem);
+    font-size: 0.8rem;
+    line-height: 1.35;
+  }
+  // the collapsible in-page table of contents is redundant next to the pane
+  .has-otp .main-content details:has(> summary.text-delta) { display: none; }
+}
+
+.otp-title {
+  padding-left: 0.75rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $grey-dk-000;
+  margin-bottom: 0.6rem;
+}
+.otp-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+}
+.otp-list .otp-item { margin: 0; padding: 0; }
+.otp-list .otp-item::before { content: none !important; }
+.otp-list a {
+  display: block;
+  padding: 0.28rem 0.5rem 0.28rem 0.75rem;
+  border-left: 2px solid $border-color;
+  color: $grey-dk-100;
+  text-decoration: none;
+  border-radius: 0 4px 4px 0;
+}
+.otp-list .otp-h3 a { padding-left: 1.6rem; font-size: 0.95em; }
+.otp-list a:hover { color: $link-color; }
+.otp-list .is-parent > a { color: $body-heading-color; font-weight: 600; }
+.otp-list .is-active > a {
+  color: $link-color;
+  font-weight: 600;
+  border-left-color: $link-color;
+  background: rgba(114, 83, 237, 0.08);
+}
+.otp-top {
+  margin-top: 0.75rem;
+  padding-left: 0.75rem;
+  font-size: 0.75rem;
+  color: $grey-dk-000 !important;
+  text-decoration: none !important;
+}
+html[data-theme="dark"] .otp-list a { color: #b5b0c2; }
+html[data-theme="dark"] .otp-list .is-parent > a { color: #f0eef5; }
+html[data-theme="dark"] .otp-list .is-active > a { color: #a58df7; border-left-color: #a58df7 !important; background: rgba(165, 141, 247, 0.12); }
+html[data-theme="dark"] .otp-list a { border-left-color: #44434d; }

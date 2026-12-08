@@ -1,0 +1,62 @@
+title: 50.020 Network Security
+description: Exam-focused revision notes for SUTD 50.020 Network Security (2026 Term 7)
+baseurl: "/NetSecDocs"
+url: "https://kenlzy.github.io"
+
+# Just the Docs, loaded remotely so GitHub Pages builds it without extra setup
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-include-cache
+
+color_scheme: light
+search_enabled: true
+search:
+  heading_level: 3
+  previews: 3
+  button: true
+
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+nav_external_links: []
+
+footer_content: "Notes compiled from the 50.020 Network Security lecture slides (Assoc. Prof. Daisuke Mashima) and guest lectures. For revision only. Built with <a href=\"https://just-the-docs.com\">Just the Docs</a>."
+
+callouts:
+  objectives:
+    title: Learning objectives
+    color: blue
+  key:
+    title: Key idea
+    color: purple
+  formula:
+    title: Formula
+    color: green
+  example:
+    title: Worked example
+    color: grey-lt
+  exam:
+    title: Exam tip
+    color: yellow
+  warning:
+    title: Common mistake
+    color: red
+
+kramdown:
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github
+  - tools
+
+# Mermaid diagrams in ```mermaid code blocks
+mermaid:
+  version: "10.9.1"

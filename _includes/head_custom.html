@@ -1,0 +1,39 @@
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+    options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+<!-- Light / dark theme: apply the saved (or system) choice before the page paints -->
+<script>
+  (function () {
+    var KEY = "netsec-theme";
+    var cssBase = "{{ '/assets/css/just-the-docs-' | relative_url }}";
+    function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+    function system() { return window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; }
+    function apply(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      var link = document.querySelector('link[rel="stylesheet"][href*="just-the-docs-"]');
+      if (link) link.setAttribute("href", cssBase + theme + ".css?v={{ site.time | date: '%s' }}");
+      var btn = document.getElementById("theme-toggle");
+      if (btn) {
+        btn.textContent = theme === "dark" ? "☀ Light" : "☾ Dark";
+        btn.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+      }
+    }
+    window.netsecToggleTheme = function () {
+      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      try { localStorage.setItem(KEY, next); } catch (e) {}
+      apply(next);
+    };
+    apply(saved() || system());
+    document.addEventListener("DOMContentLoaded", function () {
+      apply(document.documentElement.getAttribute("data-theme"));
+    });
+  })();
+</script>
+
+<!-- "On this page" pane with scrollspy -->
+<script src="{{ '/assets/js/onthispage.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

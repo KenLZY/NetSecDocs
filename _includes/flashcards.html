@@ -1,0 +1,17 @@
+{%- comment -%}
+  Flashcard deck. Usage:
+    {% include flashcards.html decks="l02" %}
+    {% include flashcards.html decks="l02,l03,l04" title="Embedded Systems" %}
+  Cards live in _data/flashcards.json, keyed by deck id.
+{%- endcomment -%}
+{%- assign fc_ids = include.decks | split: "," -%}
+<div class="fc-widget" data-title="{{ include.title }}">
+{%- for fc_id in fc_ids -%}
+{%- assign fc_deck = site.data.flashcards[fc_id] -%}
+{%- if fc_deck %}
+<script type="application/json" class="fc-deck" data-deck="{{ fc_id }}" data-title="{{ fc_deck.title | escape }}">{{ fc_deck.cards | jsonify }}</script>
+{%- endif -%}
+{%- endfor %}
+<noscript><p>Turn on JavaScript to use the flashcards.</p></noscript>
+</div>
+<script src="{{ '/assets/js/flashcards.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
